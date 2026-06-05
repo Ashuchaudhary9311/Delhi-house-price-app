@@ -1,0 +1,83 @@
+{
+  "best_model": "RandomForestRegressor",
+  "r2_score": 0.7259,
+  "mae": 2005934.62,
+  "mse": 9105871145414.88,
+  "rmse": 3017593.6,
+  "all_model_metrics": {
+    "LinearRegression": {
+      "r2": 0.7,
+      "mae": 2164149.93,
+      "mse": 9965899689834.29,
+      "rmse": 3156881.32
+    },
+    "RandomForestRegressor": {
+      "r2": 0.7259,
+      "mae": 2005934.62,
+      "mse": 9105871145414.88,
+      "rmse": 3017593.6
+    },
+    "GradientBoosting": {
+      "r2": 0.6624,
+      "mae": 2317991.19,
+      "mse": 11213360583003.21,
+      "rmse": 3348635.63
+    },
+    "XGBRegressor": {
+      "r2": 0.7111,
+      "mae": 2015355.74,
+      "mse": 9595922899848.13,
+      "rmse": 3097728.67
+    }
+  },
+  "features": [
+    "area",
+    "Bedrooms",
+    "Bathrooms",
+    "Balcony",
+    "parking",
+    "Lift",
+    "Status",
+    "neworold",
+    "Furnished_status",
+    "Landmarks",
+    "type_of_building",
+    "locality"
+  ],
+  "numerical_features": [
+    "area",
+    "Bedrooms",
+    "Bathrooms",
+    "Balcony",
+    "parking",
+    "Lift"
+  ],
+  "categorical_features": [
+    "Status",
+    "neworold",
+    "Furnished_status",
+    "Landmarks",
+    "type_of_building",
+    "locality"
+  ],
+  "feature_importances": {
+    "area": 0.7676435916700839,
+    "Bedrooms": 0.012266360559586112,
+    "Bathrooms": 0.01318293632213246,
+    "Balcony": 0.016246202701299565,
+    "parking": 0.014559846438576376,
+    "Lift": 0.013709043793999405,
+    "Status": 0.0031314242941654995,
+    "neworold": 0.004855421314384964,
+    "Furnished_status": 0.019455922266605086,
+    "Landmarks": 0.04066097706372866,
+    "type_of_building": 0.007185257160914176,
+    "locality": 0.08710301641452363
+  },
+  "dataset_shape": [
+    7587,
+    13
+  ],
+  "train_size": 6069,
+  "test_size": 1518
+}
